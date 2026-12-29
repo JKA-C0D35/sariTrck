@@ -1,0 +1,199 @@
+
+/* GLOBAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #f4f6f7;
+    --surface: #ffffff;
+    --ink: #16252b;
+    --muted: #53656c;
+    --brand: #12505c;
+    --accent: #f2c230;
+
+    color-scheme: light;
+}
+
+/* DARK MODE */
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #0f1a1e;
+        --surface: #16262c;
+        --ink: #eaf1f3;
+        --muted: #9fb2b9;
+        --brand: #7fc4d1;
+
+        color-scheme: dark;
+    }
+}
+
+/* BODY */
+
+body.login-page {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px 16px;
+
+    background: var(--bg);
+    color: var(--ink);
+
+    font-family: "Bricolage Grotesque",
+        system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* CONTAINER */
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+}
+
+/* LOGIN BOX */
+
+.box {
+    width: 100%;
+    padding: 35px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--muted);
+    border-radius: 16px;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.10);
+}
+
+.box h2 {
+    text-align: center;
+
+    font-size: 1.8rem;
+
+    color: var(--brand);
+
+    margin: 0 0 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--muted);
+    margin: 0 0 25px;
+}
+
+/* LABELS */
+
+.box label {
+    display: block;
+
+    margin-bottom: 5px;
+
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* INPUTS */
+
+.box input {
+    display: block;
+
+    width: 100%;
+
+    padding: 13px;
+
+    margin-bottom: 17px;
+
+    border: 1px solid var(--muted);
+    border-radius: 8px;
+
+    background: var(--bg);
+    color: var(--ink);
+
+    font-size: 1rem;
+
+    outline: none;
+}
+
+.box input:focus {
+    border: 2px solid var(--brand);
+}
+
+/* BUTTON */
+
+.box button {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: var(--brand);
+    color: white;
+
+    font-size: 1rem;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.box button:hover {
+    opacity: 0.85;
+}
+
+/* LINKS */
+
+.link {
+    text-align: center;
+
+    margin-top: 20px;
+
+    color: var(--brand);
+
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+/* ERROR MESSAGE */
+
+.msg {
+    display: none;
+
+    text-align: center;
+
+    color: #dc3545;
+
+    font-size: 0.9rem;
+
+    margin-top: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .box {
+        padding: 25px 20px;
+    }
+
+    .box h2 {
+        font-size: 1.5rem;
+    }
+
+}
